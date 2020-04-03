@@ -6,6 +6,6 @@
 1. Develop SPE Fits [Matt]
 1. Create Analysis Results File Output 
 
-Instructions on setting up the software framework can be found on the [home page](https://github.com/Watchman-PMT/Wavedump_Wrapper/wiki) 
+[Home](/)
 
 

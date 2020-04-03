@@ -1,11 +1,13 @@
 ### WATCHMAN UK PMT software tasks 
 
 
-| Task        | Who           | 
-| ------------- |:-------------:|
-| Automate Peak-To-Valley (PTV) fit | GS |
-| Automate Gain Fit Routine         | LN |
-
+| Task          | Who           | Status  |
+| ------------- |:-------------:|:-------:|
+| Peak-To-Valley (PTV) fit in Automation | GS |
+| SPE charge spectrum Fitting            | LN |
+| Waveform and FFT plotting tool         | ?? |
+| Pulse parameters                       | ?? |
+| Dark Count 
 
 1. Integrate Gain fitting routine into automation - 
 1. Improve waveform plotting tool - TBD 

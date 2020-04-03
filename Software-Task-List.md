@@ -6,6 +6,6 @@
 1. Develop SPE Fits [Matt]
 1. Create Analysis Results File Output 
 
-[Home](../)
+[Home](../wiki)
 
 

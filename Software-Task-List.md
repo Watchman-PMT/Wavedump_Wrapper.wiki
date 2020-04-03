@@ -2,7 +2,7 @@
 
 
 | Task                             | Who       | Status                                          |
-| ---------------------------------|:---------:|:-----------------------------------------------:| 
+| ---------------------------------|:----------|:------------------------------------------------| 
 | PTV fit in automation            | GS        | Fitting tested but only stand alone             |
 | Analysis results file output     | GS        | Currently only charge hist for LED data         |
 | Pulse fitting                    | GS,       | basic method exists                             |

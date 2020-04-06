@@ -33,6 +33,8 @@ The [Waveform_Plotter](https://github.com/Watchman-PMT/Wavedump_Wrapper/tree/mas
 
 $ waveform_plotter Run_1_PMT_78_Loc_0_Test_D.root 
 
+where the argument is the relative or absolute path to a file created using [cook_raw](https://github.com/Watchman-PMT/Wavedump_Wrapper/blob/master/Data_Processing/Cooking/cook_raw.C).
+
 ### Environment ###
 The shell script [WM.sh](https://github.com/Watchman-PMT/Wavedump_Wrapper/blob/master/WM.sh) is used to set up the environment and contains several variables including paths to header files, binaries and libraries.  It also contains functions for determining the nominal HV and first HV Step from [HVScan.txt](https://github.com/Watchman-PMT/Wavedump_Wrapper/blob/master/Common_Tools/HVScan.txt).
 

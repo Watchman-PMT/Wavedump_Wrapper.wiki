@@ -22,7 +22,7 @@ The [Analyse_Cooked](https://github.com/Watchman-PMT/Wavedump_Wrapper/tree/maste
 ### Other Executables ###
 Some programs have been be developed as stand-alone utilities. 
 
-The [Shipping_Data](https://github.com/Watchman-PMT/Wavedump_Wrapper/tree/master/Data_Analysis/Shipping_Data) folder contains the routine [shipping_data](https://github.com/Watchman-PMT/Wavedump_Wrapper/blob/master/Data_Analysis/Shipping_Data/shipping_data.C) for accessing shipping data. This routine utilises the [Common_Tools](https://github.com/Watchman-PMT/Wavedump_Wrapper/tree/master/Common_Tools) [ShippingData.C](https://github.com/Watchman-PMT/Wavedump_Wrapper/blob/master/Common_Tools/ShippingData.C) class. An example of how to print shipping data for PMT 130 is as follows:
+The [Shipping_Data](https://github.com/Watchman-PMT/Wavedump_Wrapper/tree/master/Data_Analysis/Shipping_Data) folder contains the routine [shipping_data](https://github.com/Watchman-PMT/Wavedump_Wrapper/blob/master/Data_Analysis/Shipping_Data/shipping_data.C) for accessing Hamamatsu test data. This routine utilises the [Common_Tools](https://github.com/Watchman-PMT/Wavedump_Wrapper/tree/master/Common_Tools) [ShippingData.C](https://github.com/Watchman-PMT/Wavedump_Wrapper/blob/master/Common_Tools/ShippingData.C) class. An example of how to print shipping data for PMT 130 is as follows:
 
 $ shipping_data 130
 

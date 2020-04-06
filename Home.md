@@ -17,8 +17,12 @@ The parent folder [Wavedump_Wrapper](https://github.com/Watchman-PMT/Wavedump_Wr
 ### Analysis Software ###
 The [Data_Analysis](https://github.com/Watchman-PMT/Wavedump_Wrapper/tree/master/Data_Analysis) folder contains software for the following purposes: to be used in the common processing and analysis pipeline, for developing stand-alone analysis routines and the pipeline itself, and to store potentially useful historical code that may be integrated into the pipeline.  
 
-The [Analyse_Cooked](https://github.com/Watchman-PMT/Wavedump_Wrapper/tree/master/Data_Analysis/Analyse_Cooked) folder contains the mother analysis program [analyse_cooked](https://github.com/Watchman-PMT/Wavedump_Wrapper/blob/master/Data_Analysis/Analyse_Cooked/analyse_cooked.C). This program is intended for analysing data that have been processed using the command line executables [dat_to_root](https://github.com/Watchman-PMT/Wavedump_Wrapper/blob/master/Data_Processing/Binary_Conversion/dat_to_root.cpp) and [cook_raw](https://github.com/Watchman-PMT/Wavedump_Wrapper/blob/master/Data_Processing/Cooking/cook_raw.C) and as a place to integrate latest analysis routines into a common framework.
+The [Analyse_Cooked](https://github.com/Watchman-PMT/Wavedump_Wrapper/tree/master/Data_Analysis/Analyse_Cooked) folder contains the mother analysis program [analyse_cooked](https://github.com/Watchman-PMT/Wavedump_Wrapper/blob/master/Data_Analysis/Analyse_Cooked/analyse_cooked.C). This program is intended for analysing data that have been processed using the command line executables [dat_to_root](https://github.com/Watchman-PMT/Wavedump_Wrapper/blob/master/Data_Processing/Binary_Conversion/dat_to_root.cpp) and [cook_raw](https://github.com/Watchman-PMT/Wavedump_Wrapper/blob/master/Data_Processing/Cooking/cook_raw.C) and where analysis routines that are ready to be included should be integrated into the common framework.
 
-The [Shipping_Data](https://github.com/Watchman-PMT/Wavedump_Wrapper/tree/master/Data_Analysis/Shipping_Data) folder contains a stand-alone routine for accessing shipping data.
+Some programs will be developed as stand-alone utilities. 
 
-The [Waveform_Plotter](https://github.com/Watchman-PMT/Wavedump_Wrapper/tree/master/Data_Analysis/Waveform_Plotter) folder contains code for plotting waveforms and/or FFTs.  Note that this code utilises [Analyse_Cooked/TCookedAnalyser.C](https://github.com/Watchman-PMT/Wavedump_Wrapper/blob/master/Data_Analysis/Analyse_Cooked/TCookedAnalyser.C) to read from root files.
+The [Shipping_Data](https://github.com/Watchman-PMT/Wavedump_Wrapper/tree/master/Data_Analysis/Shipping_Data) folder contains a routine for accessing shipping data information using a command line executable
+
+$ shipping_data 130
+
+The [Waveform_Plotter](https://github.com/Watchman-PMT/Wavedump_Wrapper/tree/master/Data_Analysis/Waveform_Plotter) folder contains code to create and executable for plotting waveforms and/or FFTs from root files.  

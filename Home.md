@@ -29,3 +29,12 @@ $ shipping_data 130
 The [Waveform_Plotter](https://github.com/Watchman-PMT/Wavedump_Wrapper/tree/master/Data_Analysis/Waveform_Plotter) folder contains code to create and executable for plotting waveforms and/or FFTs from root files.  This routine utilises the [TCookedAnalyser.C](https://github.com/Watchman-PMT/Wavedump_Wrapper/blob/master/Data_Analysis/Analyse_Cooked/TCookedAnalyser.C) class.  An example of how to plot waveforms or FFTs is as follows:
 
 $ waveform_plotter Run_1_PMT_78_Loc_0_Test_D.root 
+
+### Environment ###
+The shell script [WM.sh](https://github.com/Watchman-PMT/Wavedump_Wrapper/blob/master/WM.sh) is used to set up the environment and contains several variables including paths to header files, binaries and libraries.  It also contains functions for determining the nominal HV and first HV Step from [HVScan.txt](https://github.com/Watchman-PMT/Wavedump_Wrapper/blob/master/Common_Tools/HVScan.txt).
+
+To print, for example, the nominal HV for PMT 15 use the following: 
+$ nominal_HV 7
+
+To print, for example, the first HV step for PMT 131 use the following: 
+$ HV_step_1 131

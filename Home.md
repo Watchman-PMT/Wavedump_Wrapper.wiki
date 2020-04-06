@@ -34,7 +34,9 @@ $ waveform_plotter Run_1_PMT_78_Loc_0_Test_D.root
 The shell script [WM.sh](https://github.com/Watchman-PMT/Wavedump_Wrapper/blob/master/WM.sh) is used to set up the environment and contains several variables including paths to header files, binaries and libraries.  It also contains functions for determining the nominal HV and first HV Step from [HVScan.txt](https://github.com/Watchman-PMT/Wavedump_Wrapper/blob/master/Common_Tools/HVScan.txt).
 
 To print, for example, the nominal HV for PMT 15 use the following: 
+
 $ nominal_HV 7
 
 To print, for example, the first HV step for PMT 131 use the following: 
+
 $ HV_step_1 131

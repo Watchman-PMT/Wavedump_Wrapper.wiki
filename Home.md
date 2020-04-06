@@ -29,5 +29,3 @@ $ shipping_data 130
 The [Waveform_Plotter](https://github.com/Watchman-PMT/Wavedump_Wrapper/tree/master/Data_Analysis/Waveform_Plotter) folder contains code to create and executable for plotting waveforms and/or FFTs from root files.  This routine utilises the [TCookedAnalyser.C](https://github.com/Watchman-PMT/Wavedump_Wrapper/blob/master/Data_Analysis/Analyse_Cooked/TCookedAnalyser.C) class.  An example of how to plot waveforms or FFTs is as follows (presuming the program has already been built with [making.sh](https://github.com/Watchman-PMT/Wavedump_Wrapper/blob/master/making.sh) or otherwise:
 
 $ waveform_plotter Run_1_PMT_78_Loc_0_Test_D.root 
-
-Note that waveform_plotter is still in a development stage.

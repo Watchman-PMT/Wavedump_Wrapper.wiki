@@ -40,7 +40,7 @@ The shell script [WM.sh](https://github.com/Watchman-PMT/Wavedump_Wrapper/blob/m
 
 To print the nominal HV for PMT 15: 
 
-$ nominal_HV 7
+$ nominal_HV 15
 
 To print the first HV step for PMT 131: 
 

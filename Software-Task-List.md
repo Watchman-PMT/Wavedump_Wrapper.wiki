@@ -10,9 +10,9 @@
 | Waveform and FFT plotting tool   | SQ, GS     | basic routine exists                     |
 | Dark Count Rate vs time          | CT, GS     | dark count rate is printed to screen     |
 | Gain routine                     | LN?, MN    | working stand alone run one version      |
-| HV Steps calculator function     | ??, LN, MN | some code, new methods developed         |
-| Shipping Data Tools              | ??,        | framework developed                      |
-| Code Testing                     | ??         | require psuedo data                      |
+| HV Steps calculator function     | MC, MN     | some code, new methods developed         |
+| Shipping Data Tools              | MC,GS      | framework developed                      |
+| Data Generation                  | ??         | create pulse/charge data from fit funcs. |
 | User Guide                       | GS,??      | comments and readme                      |
 
 [Wiki Home Page](../wiki)
